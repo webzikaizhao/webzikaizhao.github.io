@@ -194,9 +194,9 @@
         <div class="eyebrow">Electrical Engineering · Machine Learning</div>
         <h1 id="name">Zikai Zhao</h1>
         <p>I’m an undergraduate in the electrical engineering dual-degree program at <strong>Zhejiang University</strong> and the <strong>University of Illinois Urbana-Champaign</strong>, expecting to graduate in June 2027.</p>
-        <p>My current research with Prof. Fadi Kurdahi at <strong>UC Irvine</strong> focuses on physics-informed drone dynamics and fault diagnosis in Kolmogorov–Arnold Networks.</p>
+        <p>In summer 2026, I worked with Prof. Fadi Kurdahi at <strong>UC Irvine</strong> on quadrotor trajectory prediction and fault diagnosis in Kolmogorov–Arnold networks.</p>
         <div class="profile-links">
-          <a href="mailto:zikai3@illinois.edu">Email <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="mailto:zikai1.23@intl.zju.edu.cn">Email <span class="arrow" aria-hidden="true">↗</span></a>
           <a href="https://github.com/disclaimerr" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
           <a href="cv.pdf" target="_blank" rel="noopener">Curriculum vitae <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
@@ -216,16 +216,20 @@
           <h3>Zhejiang University</h3>
           <p>B.Eng. in Electrical Engineering and Automation</p>
           <p>Dual degree · <span class="date">Sep 2023 – Jun 2027 (expected)</span></p>
-          <p class="gpa">GPA <strong>4.17 / 4.3</strong></p>
+          <p class="gpa">GPA <strong>4.17 / 4.3</strong> · Ranked <strong>5 of 70</strong></p>
         </article>
         <article>
           <h3>University of Illinois Urbana-Champaign</h3>
           <p>B.S. in Electrical Engineering</p>
           <p>Dual degree · <span class="date">Sep 2023 – Jun 2027 (expected)</span></p>
           <p class="gpa">GPA <strong>3.96 / 4.0</strong></p>
-          <p class="minor">Minor in Computer Science — requirements completed</p>
+          <p class="minor">Minor in Computer Science (pending confirmation)</p>
         </article>
       </div>
+      <details>
+        <summary>Relevant coursework</summary>
+        <p>Digital Signal Processing (A+), Digital Signal Processing Lab (A), Probability with Engineering Applications (A+), Fields and Waves I (A+), Semiconductor Electronics (A+), Electronic Circuits (A+), Electronic Circuits Laboratory (A), Programming Methods for ML (B+), Digital Systems Laboratory (A+), Game Development (A), and Applied Machine Learning (A).</p>
+      </details>
     </section>
 
     <section class="section" id="research" aria-labelledby="research-title">
@@ -247,9 +251,9 @@
           </svg>
         </figure>
         <div>
-          <div class="project-type">Physics-informed learning · Ongoing</div>
+          <div class="project-type">Physics-informed learning · Summer research intern</div>
           <h3>Physics-informed learning for quadrotor dynamics</h3>
-          <div class="meta">Prof. Fadi Kurdahi · UC Irvine <span aria-hidden="true"> / </span> <span class="date">Jun 2026 – present</span></div>
+          <div class="meta">Prof. Fadi Kurdahi · UC Irvine <span aria-hidden="true"> / </span> <span class="date">Jun – Aug 2026</span></div>
           <p>Trained a temporal Kolmogorov&ndash;Arnold network (HybridKAN) and a multilayer perceptron (MLP) on <strong>NeuroBEM flight data</strong> to predict body-frame forces and torques from recent motion and motor speeds.</p>
           <div class="result">
             <p class="result-label">Across 13 held-out flights, adding terminal-state and velocity-checkpoint losses to models trained with all three local constraints reduced mean endpoint position error after one second.</p>
@@ -283,32 +287,28 @@
           </svg>
         </figure>
         <div>
-          <div class="project-type">Model diagnostics · Ongoing</div>
+          <div class="project-type">Model diagnostics · Summer research intern</div>
           <h3>Fault diagnosis in Kolmogorov–Arnold Networks</h3>
-          <div class="meta">Prof. Fadi Kurdahi · UC Irvine <span aria-hidden="true"> / </span> <span class="date">Jun 2026 – present</span></div>
-          <p>Investigating fault localization through <strong>single-parameter error injection</strong> in a three-person team. Switched from classification to function-fitting tasks to make fault-induced error regions easier to detect.</p>
-          <p class="finding">Observed <strong>input-localized error</strong> that narrows candidate nodes or layers in function-fitting experiments.</p>
-          <details>
-            <summary>Experimental context</summary>
-            <p>Conducted experiments with regular feedback from senior researchers, compared behavior with MLP baselines, and identified KAN runtime limitations.</p>
-          </details>
+          <div class="meta">Prof. Fadi Kurdahi · UC Irvine <span aria-hidden="true"> / </span> <span class="date">Jul – Aug 2026</span></div>
+          <p>Compared how quickly a KAN and a multilayer perceptron could locate a single faulty parameter. In the KAN, each spline coefficient affects a limited input range, so the location of the error helped narrow the search.</p>
+          <p class="finding">The two models took <strong>comparable time to diagnose a fault</strong>. Spline evaluation lacked optimized acceleration, offsetting the advantage of the smaller search space.</p>
         </div>
       </article>
       <div class="research-more">
         <article class="work-card">
           <div class="project-type">Digital circuit design</div>
           <h3>4-bit absolute value detector</h3>
-          <div class="meta">Prof. Dejan Markovic · UCLA <span aria-hidden="true"> / </span> <span class="date">Sep – Dec 2024</span></div>
+          <div class="meta">Undergraduate researcher (remote) · Prof. Dejan Markovic · UCLA <span aria-hidden="true"> / </span> <span class="date">Sep – Dec 2024</span></div>
           <p>Independently derived a minimal Boolean design from a 128-entry truth table and optimized gate topology and sizing, reaching a minimum delay of approximately 33.7 delay units.</p>
-          <p><strong>Approximately 60% lower energy</strong> (72.91 → 29.165) through joint supply-voltage and gate-sizing optimization, under a 1.5× minimum-delay constraint.</p>
+          <p>Optimizing the supply voltage alone brought energy consumption to <strong>about 60% of its original value</strong> under a delay limit of 1.5 times the minimum.</p>
           <div class="paper"><span class="paper-label">Project paper · ICCSM 2025</span><a href="https://doi.org/10.5220/0014000300004918" target="_blank" rel="noopener noreferrer">A New Design of 4-Bit Absolute Value Detector <span aria-hidden="true">↗</span></a><br>Zikai Zhao · pp. 122–127</div>
         </article>
         <article class="work-card">
           <div class="project-type">Radar sensing</div>
           <h3>Millimeter-wave radar for fruit sugar measurement</h3>
-          <div class="meta">Prof. Yong Wang · Zhejiang University <span aria-hidden="true"> / </span> <span class="date">Jun – Aug 2024</span></div>
-          <p>Improved data acquisition and preprocessing for non-destructive apple sweetness classification using multi-frame sampling and temporal averaging.</p>
-          <p>Collected signals across apple varieties and four positions per fruit to account for measurement variation; contributed to a pipeline using multi-frame classification and majority voting.</p>
+          <div class="meta">Summer research intern · Prof. Yong Wang · Zhejiang University <span aria-hidden="true"> / </span> <span class="date">Jun – Aug 2024</span></div>
+          <p>Used millimeter-wave radar reflections and machine learning models to classify apples by sweetness without damaging the fruit.</p>
+          <p>Collected sweetness measurements, refined the testing interface, and repeated computations to improve measurement stability.</p>
         </article>
       </div>
     </section>
@@ -322,7 +322,7 @@
         <article class="work-card">
           <div class="project-type">Natural language processing</div>
           <h3>BERT sentiment classification</h3>
-          <div class="meta">Prof. Nickvash Kani<br><span class="date">Apr – May 2026</span></div>
+          <div class="meta">Prof. Nickvash Kani · UIUC<br><span class="date">Apr – May 2026</span></div>
           <p>Wrote the code for binary sentiment classification of IMDb reviews using BERT’s first-token representation. Allocated a 512-token budget between the beginning and ending of each review.</p>
           <p><strong>92% accuracy</strong> in course-project experiments.</p>
           <div class="project-tools">BERT · Text classification</div>
@@ -332,14 +332,14 @@
           <h3>FPGA game: Tank Turmoil</h3>
           <div class="meta">Prof. Zuofu Chen · UIUC<br><span class="date">Nov – Dec 2025</span></div>
           <p>Implemented a two-player tank game with movement, shooting, item collection, and audio. Built VGA output, GPIO keyboard controls, collision logic, and an LCG for random maps.</p>
-          <p>Simplified collision logic to <strong>reduce DSP usage</strong> while preserving gameplay.</p>
+          <p>Added temporary invincibility, wall-piercing shots, background music, and sound effects for firing and defeat.</p>
           <div class="project-tools">SystemVerilog · FPGA</div>
         </article>
         <article class="work-card">
           <div class="project-type">Game development</div>
           <h3>Unreal Engine 5 FPS</h3>
           <div class="meta">Prof. Eric Shaffer · UIUC<br><span class="date">Oct – Dec 2025</span></div>
-          <p>Developed health, leveling, and shop systems; boss AI and attack patterns; and transitions between levels with persistent player state.</p>
+          <p>Built health, leveling, point-allocation, and shop interfaces. Implemented boss attacks, teleportation, and self-healing, and carried player state across levels.</p>
           <p>Coordinated team meetings and tracked project progress.</p>
           <div class="project-tools">Unreal Engine 5 · Gameplay systems</div>
         </article>
@@ -357,15 +357,16 @@
           <h3 class="subheading">Selected honors &amp; leadership</h3>
           <ul class="honors">
             <li><strong>Dean’s List, UIUC</strong> · <time>Fall 2025</time></li>
-            <li><strong>Third Prize, ZJU Concrete Dragon Boat Competition</strong> · <time datetime="2025-05">May 2025</time><span class="honor-detail">Led boat design, balancing speed, maneuverability, and structural integrity under dimensional constraints.</span></li>
-            <li><strong>ZJU Academic Excellence Award &amp; Third-class Scholarship</strong><span class="honor-detail">University-level honors · Top 15% · <time datetime="2024-12">Dec 2024</time></span></li>
+            <li><strong>Third Prize, 6th Zhejiang University Concrete Dragon Boat Competition</strong> · <time datetime="2025-05">May 2025</time><span class="honor-detail">Led boat design, balancing speed, maneuverability, and structural integrity under dimensional constraints.</span></li>
+            <li><strong>ZJUI Third-Class Academic Scholarship</strong><span class="honor-detail">2023–24 · <time datetime="2025-01">Jan 2025</time><br>2024–25 · <time datetime="2025-12">Dec 2025</time></span></li>
+            <li><strong>Zhejiang University Academic Excellence Award</strong><span class="honor-detail">Top 15% · <time datetime="2024-12">Dec 2024</time></span></li>
           </ul>
         </div>
         <div>
           <h3 class="subheading">Technical skills</h3>
           <dl class="skills">
-            <dt>Programming</dt><dd>Python · C/C++ · CUDA · SystemVerilog</dd>
-            <dt>Tools &amp; platforms</dt><dd>PyTorch · scikit-learn · rospy (ROS) · Unreal Engine 5</dd>
+            <dt>Programming</dt><dd>Python · C/C++ · SystemVerilog · MATLAB</dd>
+            <dt>Tools &amp; platforms</dt><dd>CUDA · Unreal Engine 5 · rospy (ROS) · PyTorch · scikit-learn · LaTeX</dd>
           </dl>
         </div>
       </div>
@@ -375,12 +376,12 @@
       <h2 id="contact-title">Get in touch</h2>
       <div>
         <p>For questions about my work or to exchange ideas:</p>
-        <a class="email" href="mailto:zikai3@illinois.edu">zikai3@illinois.edu</a>
-        <div class="contact-links"><a href="mailto:zikai1.23@intl.zju.edu.cn">ZJU email</a><a href="https://github.com/disclaimerr" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="cv.pdf" target="_blank" rel="noopener">Full CV <span aria-hidden="true">↗</span></a></div>
+        <a class="email" href="mailto:zikai1.23@intl.zju.edu.cn">zikai1.23@intl.zju.edu.cn</a>
+        <div class="contact-links"><a href="https://github.com/disclaimerr" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="cv.pdf" target="_blank" rel="noopener">Full CV <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
   </main>
-  <footer class="footer wrap"><span>© <span id="year">2026</span> Zikai Zhao · Updated October 2026</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="footer wrap"><span>© <span id="year">2026</span> Zikai Zhao · Updated December 2026</span><a href="#top">Back to top ↑</a></footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
