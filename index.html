@@ -54,7 +54,6 @@
     .heading-group { display: flex; align-items: center; gap: 12px; }
     h2 { font: 31px/1.25 var(--serif); letter-spacing: -.7px; }
     .section-note { font-size: 11px; color: var(--muted); }
-    .new { display: inline-block; vertical-align: middle; padding: 1px 6px; border: 1px solid #c4d3da; border-radius: 3px; color: var(--blue); font: 500 10px/1.6 var(--sans); letter-spacing: .03em; white-space: nowrap; }
     .education-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; }
     .education-grid article + article { padding-left: 38px; border-left: 1px solid var(--line); }
     .education-grid h3 { font: 22px/1.4 var(--serif); letter-spacing: -.3px; }
@@ -168,7 +167,7 @@
     @media print {
       body { background: white; font-size: 11pt; }
       .wrap { width: 100%; }
-      .header, .profile-links, .experiment, .footer, .skip-link, .new { display: none; }
+      .header, .profile-links, .experiment, .footer, .skip-link { display: none; }
       .intro { padding-top: 0; gap: 35px; }
       .section { padding-block: 20px; }
       .project, .work-card, .education-grid article { break-inside: avoid; }
@@ -210,8 +209,7 @@
 
     <section class="section" id="education" aria-labelledby="education-title">
       <div class="section-head">
-        <div class="heading-group"><h2 id="education-title">Education</h2><span class="new">New</span></div>
-        <span class="section-note">“New” marks content added in October 2026.</span>
+        <div class="heading-group"><h2 id="education-title">Education</h2></div>
       </div>
       <div class="education-grid">
         <article>
@@ -298,7 +296,7 @@
       </article>
       <div class="research-more">
         <article class="work-card">
-          <div class="project-type">Digital circuit design <span class="new">New</span></div>
+          <div class="project-type">Digital circuit design</div>
           <h3>4-bit absolute value detector</h3>
           <div class="meta">Prof. Dejan Markovic · UCLA <span aria-hidden="true"> / </span> <span class="date">Sep – Dec 2024</span></div>
           <p>Independently derived a minimal Boolean design from a 128-entry truth table and optimized gate topology and sizing, reaching a minimum delay of approximately 33.7 delay units.</p>
@@ -306,7 +304,7 @@
           <div class="paper"><span class="paper-label">Project paper · ICCSM 2025</span><a href="https://doi.org/10.5220/0014000300004918" target="_blank" rel="noopener noreferrer">A New Design of 4-Bit Absolute Value Detector <span aria-hidden="true">↗</span></a><br>Zikai Zhao · pp. 122–127</div>
         </article>
         <article class="work-card">
-          <div class="project-type">Radar sensing <span class="new">New</span></div>
+          <div class="project-type">Radar sensing</div>
           <h3>Millimeter-wave radar for fruit sugar measurement</h3>
           <div class="meta">Prof. Yong Wang · Zhejiang University <span aria-hidden="true"> / </span> <span class="date">Jun – Aug 2024</span></div>
           <p>Improved data acquisition and preprocessing for non-destructive apple sweetness classification using multi-frame sampling and temporal averaging.</p>
@@ -322,7 +320,7 @@
       </div>
       <div class="academic-grid">
         <article class="work-card">
-          <div class="project-type">Natural language processing <span class="new">New</span></div>
+          <div class="project-type">Natural language processing</div>
           <h3>BERT sentiment classification</h3>
           <div class="meta">Prof. Nickvash Kani<br><span class="date">Apr – May 2026</span></div>
           <p>Wrote the code for binary sentiment classification of IMDb reviews using BERT’s first-token representation. Allocated a 512-token budget between the beginning and ending of each review.</p>
@@ -338,7 +336,7 @@
           <div class="project-tools">SystemVerilog · FPGA</div>
         </article>
         <article class="work-card">
-          <div class="project-type">Game development <span class="new">New</span></div>
+          <div class="project-type">Game development</div>
           <h3>Unreal Engine 5 FPS</h3>
           <div class="meta">Prof. Eric Shaffer · UIUC<br><span class="date">Oct – Dec 2025</span></div>
           <p>Developed health, leveling, and shop systems; boss AI and attack patterns; and transitions between levels with persistent player state.</p>
@@ -353,7 +351,7 @@
     </section>
 
     <section class="section" id="background" aria-labelledby="background-title">
-      <div class="section-head"><div class="heading-group"><h2 id="background-title">Honors &amp; skills</h2><span class="new">New</span></div></div>
+      <div class="section-head"><div class="heading-group"><h2 id="background-title">Honors &amp; skills</h2></div></div>
       <div class="background-grid">
         <div>
           <h3 class="subheading">Selected honors &amp; leadership</h3>
