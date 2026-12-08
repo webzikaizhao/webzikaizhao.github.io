@@ -248,19 +248,19 @@
         </figure>
         <div>
           <div class="project-type">Physics-informed learning · Ongoing</div>
-          <h3>Physics-informed learning for drone dynamics</h3>
+          <h3>Physics-informed learning for quadrotor dynamics</h3>
           <div class="meta">Prof. Fadi Kurdahi · UC Irvine <span aria-hidden="true"> / </span> <span class="date">Jun 2026 – present</span></div>
-          <p>Developing dynamics models on the <strong>NeuroBEM dataset</strong> for long-horizon trajectory prediction, incorporating physical constraints and trajectory-error penalties into training.</p>
+          <p>Trained a temporal Kolmogorov&ndash;Arnold network (HybridKAN) and a multilayer perceptron (MLP) on <strong>NeuroBEM flight data</strong> to predict body-frame forces and torques from recent motion and motor speeds.</p>
           <div class="result">
-            <p class="result-label">Tail-segment trajectory error on challenging test cases</p>
+            <p class="result-label">Across 13 held-out flights, adding terminal-state and velocity-checkpoint losses to models trained with all three local constraints reduced mean endpoint position error after one second.</p>
             <div class="metrics">
-              <div class="metric"><strong>≈ ⅓ lower</strong>than a one-step, data-only baseline</div>
-              <div class="metric"><strong>≈ ¼ of the error</strong>of a physics-only baseline</div>
+              <div class="metric"><strong>35.9% reduction</strong>HybridKAN</div>
+              <div class="metric"><strong>30.9% reduction</strong>MLP</div>
             </div>
           </div>
           <details>
             <summary>Methods &amp; ablations</summary>
-            <p>Evaluated symmetry, monotonicity, and zero-state constraints, individually and in combination. Ablations identified mismatched symmetry assumptions and test-coverage limitations affecting the benefit of these constraints.</p>
+            <p>Tested whether the models respect left-right symmetry, predict increasing thrust as rotor speed rises, and predict zero force and torque at rest with the motors off. These constraints improved the local responses they targeted, but their effects on endpoint position error varied.</p>
           </details>
         </div>
       </article>
