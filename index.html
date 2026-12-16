@@ -61,7 +61,14 @@
     .education-grid .gpa { margin-top: 14px; font-size: 14px; color: var(--ink); }
     .gpa strong { font-size: 19px; font-weight: 500; font-variant-numeric: tabular-nums; }
     .education-grid .minor { font-size: 12px; color: var(--blue); }
-    .project { display: grid; grid-template-columns: 222px minmax(0, 1fr); gap: 35px; align-items: start; padding-block: 31px; border-bottom: 1px solid var(--line); }
+    .paper, .project { display: grid; grid-template-columns: 222px minmax(0, 1fr); gap: 35px; align-items: start; }
+    .paper + .paper { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .paper-label { display: flex; flex-direction: column; gap: 4px; }
+    .paper time { font: 22px/1.4 var(--serif); color: var(--blue); }
+    .paper h3 { font: 23px/1.4 var(--serif); letter-spacing: -.3px; text-wrap: balance; }
+    .paper p { font-size: 14px; color: var(--muted); margin-top: 4px; }
+    .paper-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 8px; font-size: 13px; }
+    .project { padding-block: 31px; border-bottom: 1px solid var(--line); }
     .project:first-of-type { padding-top: 0; }
     .project-visual { background: #edf1f3; border-radius: 3px; overflow: hidden; margin-top: 7px; }
     .project-visual.warm { background: #eeede6; }
@@ -85,8 +92,6 @@
     .work-card h3 { font: 22px/1.4 var(--serif); letter-spacing: -.3px; margin-block: 7px 9px; }
     .work-card .meta { font-size: 11px; }
     .work-card p + p { margin-top: 10px; }
-    .paper { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.8; }
-    .paper-label { display: block; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 3px; }
     .academic-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 31px; }
     .academic-grid .work-card { border-top: 2px solid #c4d0d6; padding-top: 16px; }
     .academic-grid .work-card p { font-size: 13px; }
@@ -123,16 +128,17 @@
       .portrait img { width: 210px; height: 269px; }
       .education-grid { gap: 26px; }
       .education-grid article + article { padding-left: 26px; }
-      .project { grid-template-columns: 176px minmax(0, 1fr); gap: 26px; }
+      .paper, .project { grid-template-columns: 176px minmax(0, 1fr); gap: 26px; }
       .academic-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
       .background-grid { gap: 32px; }
       .contact { grid-template-columns: 176px minmax(0, 1fr); gap: 26px; }
     }
     @media (max-width: 640px) {
       .wrap { width: calc(100% - 40px); }
-      .header { padding-block: 22px; flex-wrap: wrap; gap: 19px; }
+      .header { position: relative; padding-block: 22px; flex-wrap: wrap; gap: 19px; }
       .wordmark { font-size: 22px; }
-      .nav { width: 100%; gap: 0; justify-content: space-between; font-size: 11px; }
+      .nav { width: 100%; flex-wrap: wrap; gap: 8px; justify-content: space-between; }
+      .nav .cv-link { position: absolute; top: 23px; right: 0; }
       .intro { grid-template-columns: 1fr; gap: 28px; padding-block: 35px; }
       h1 { font-size: 56px; margin-block: 13px 17px; }
       .intro p { font-size: 15px; }
@@ -147,6 +153,11 @@
       .education-grid article + article { padding: 20px 0 0; border-left: 0; border-top: 1px solid var(--line); }
       .education-grid h3 { font-size: 21px; }
       .education-grid .gpa { margin-top: 9px; }
+      .paper { grid-template-columns: 1fr; gap: 8px; }
+      .paper-label { flex-direction: row; align-items: baseline; gap: 14px; }
+      .paper time { font-size: 18px; }
+      .paper h3 { font-size: 21px; }
+      .paper-links { column-gap: 15px; }
       .project { grid-template-columns: 1fr; gap: 18px; }
       .project-visual { margin-top: 0; }
       .project-visual svg { height: 155px; }
@@ -163,6 +174,9 @@
       .email { font-size: 24px; }
       .footer { font-size: 10px; flex-wrap: wrap; gap: 10px 20px; }
     }
+    @media (max-width: 430px) {
+      .nav { display: grid; grid-template-columns: repeat(3, auto); font-size: 13px; }
+    }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     @media print {
       body { background: white; font-size: 11pt; }
@@ -170,7 +184,7 @@
       .header, .profile-links, .experiment, .footer, .skip-link { display: none; }
       .intro { padding-top: 0; gap: 35px; }
       .section { padding-block: 20px; }
-      .project, .work-card, .education-grid article { break-inside: avoid; }
+      .paper, .project, .work-card, .education-grid article { break-inside: avoid; }
       a { color: inherit; }
     }
   </style>
@@ -182,6 +196,7 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
       <a href="#research">Research</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
@@ -231,6 +246,42 @@
       </details>
     </section>
 
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="section-head">
+        <h2 id="publications-title">Publications</h2>
+      </div>
+      <article class="paper" id="quadrotor-paper">
+        <div class="paper-label">
+          <time datetime="2026-12">December 2026</time>
+          <span class="project-type">Preprint</span>
+        </div>
+        <div>
+          <h3>Physics-Informed Learning for Quadrotor Dynamics</h3>
+          <p><strong>Zikai Zhao</strong>, Chaoran Yuan, Fadi Kurdahi</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2612.19549" target="_blank" rel="noopener noreferrer">arXiv:2612.19549 <span aria-hidden="true">↗</span></a>
+            <a href="https://arxiv.org/pdf/2612.19549" target="_blank" rel="noopener noreferrer" aria-label="Quadrotor dynamics PDF">PDF <span aria-hidden="true">↗</span></a>
+            <a href="https://doi.org/10.48550/arXiv.2612.19549" target="_blank" rel="noopener noreferrer" aria-label="Quadrotor dynamics DOI">DOI <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="paper" id="detector-paper">
+        <div class="paper-label">
+          <time datetime="2025">2025</time>
+          <span class="project-type">Conference paper</span>
+        </div>
+        <div>
+          <h3>A New Design of 4-Bit Absolute Value Detector</h3>
+          <p><strong>Zikai Zhao</strong></p>
+          <div class="paper-links">
+            <a href="https://www.scitepress.org/PublishedPapers/2025/140003/" target="_blank" rel="noopener noreferrer">ICCSM 2025, pp. 122–127 <span aria-hidden="true">↗</span></a>
+            <a href="https://www.scitepress.org/PublishedPapers/2025/140003/140003.pdf" target="_blank" rel="noopener noreferrer" aria-label="4-bit detector PDF">PDF <span aria-hidden="true">↗</span></a>
+            <a href="https://doi.org/10.5220/0014000300004918" target="_blank" rel="noopener noreferrer" aria-label="4-bit detector DOI">DOI <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </section>
+
     <section class="section" id="research" aria-labelledby="research-title">
       <div class="section-head">
         <h2 id="research-title">Research experience</h2>
@@ -265,13 +316,6 @@
             <summary>Methods &amp; ablations</summary>
             <p>Tested whether the models respect left-right symmetry, predict increasing thrust as rotor speed rises, and predict zero force and torque at rest with the motors off. These constraints improved the local responses they targeted, but their effects on endpoint position error varied.</p>
           </details>
-          <div class="paper" id="quadrotor-paper">
-            <span class="paper-label">Preprint · December 2026</span>
-            Zikai Zhao, Chaoran Yuan, Fadi Kurdahi<br>
-            <a href="https://arxiv.org/abs/2612.19549" target="_blank" rel="noopener noreferrer">arXiv:2612.19549 <span aria-hidden="true">↗</span></a> ·
-            <a href="https://arxiv.org/pdf/2612.19549" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a> ·
-            <a href="https://doi.org/10.48550/arXiv.2612.19549" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a>
-          </div>
         </div>
       </article>
       <article class="project">
@@ -307,7 +351,6 @@
           <div class="meta">Undergraduate researcher (remote) · Prof. Dejan Markovic · UCLA <span aria-hidden="true"> / </span> <span class="date">Sep – Dec 2024</span></div>
           <p>Independently derived a minimal Boolean design from a 128-entry truth table and optimized gate topology and sizing, reaching a minimum delay of approximately 33.7 delay units.</p>
           <p>Optimizing the supply voltage alone brought energy consumption to <strong>about 60% of its original value</strong> under a delay limit of 1.5 times the minimum.</p>
-          <div class="paper"><span class="paper-label">Project paper · ICCSM 2025</span><a href="https://doi.org/10.5220/0014000300004918" target="_blank" rel="noopener noreferrer">A New Design of 4-Bit Absolute Value Detector <span aria-hidden="true">↗</span></a><br>Zikai Zhao · pp. 122–127</div>
         </article>
         <article class="work-card">
           <div class="project-type">Radar sensing</div>
